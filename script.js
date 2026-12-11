@@ -208,7 +208,7 @@ const DEFAULT_ENTRIES = {
       "score": "97",
       "description": "Final Presentation"
     }
-  ],
+  ]
   ],
   projects: []
 };
